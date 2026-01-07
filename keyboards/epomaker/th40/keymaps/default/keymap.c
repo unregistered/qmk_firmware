@@ -20,9 +20,6 @@
 #include QMK_KEYBOARD_H
 #include "rdmctmzt_common.h"
 
-#undef DYNAMIC_KEYMAP_LAYER_COUNT
-#define DYNAMIC_KEYMAP_LAYER_COUNT 8
-
 #define L_BASE 0
 #define L_SYMB 1
 #define L_NUMP 2
@@ -43,6 +40,8 @@
 #define X_HYPRT HYPR(KC_T)
 #define X_HYPRF HYPR(KC_F)
 #define X_HYPRC HYPR(KC_C)
+#define KC_CLFT LCTL(KC_LEFT)
+#define KC_CRGT LCTL(KC_RGHT)
 
 const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
     [0] = LAYOUT_tkl_ansi( // BASE
@@ -70,8 +69,8 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
         EE_CLR ,_______,KC_LGUI,                QK_BAT ,XXXXXXX,_______,        _______,XXXXXXX,KC_NO
     ),
     [4] = LAYOUT_tkl_ansi( // MEDIA PLANE
-        KC_1   ,KC_2   ,KC_3   ,KC_4   ,KC_5   ,KC_6   ,KC_7   ,KC_8   ,KC_9   ,KC_0   ,XXXXXXX,KC_MUTE,
-        KC_SLEP,XXXXXXX,XXXXXXX,XXXXXXX,XXXXXXX,XXXXXXX,XXXXXXX,XXXXXXX,XXXXXXX,XXXXXXX,        KC_VOLU,
+        XXXXXXX,KC_1   ,KC_2   ,KC_3   ,KC_4   ,KC_5   ,KC_6   ,KC_7   ,KC_8   ,KC_9   ,KC_0   ,KC_MUTE,
+        KC_SLEP,XXXXXXX,KC_CLFT,XXXXXXX,KC_CRGT,XXXXXXX,XXXXXXX,XXXXXXX,XXXXXXX,XXXXXXX,        KC_VOLU,
         _______,XXXXXXX,XXXXXXX,XXXXXXX,XXXXXXX,XXXXXXX,XXXXXXX,XXXXXXX,XXXXXXX,XXXXXXX,XXXXXXX,KC_VOLD,
         XXXXXXX,_______,_______,                _______,XXXXXXX,_______,        _______,XXXXXXX,KC_NO
     )

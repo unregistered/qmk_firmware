@@ -51,6 +51,7 @@ quantum/version.h
 # Eclipse/PyCharm/Other IDE Settings
 *.iml
 .browse.VC.db*
+.claude/
 .cproject
 .idea
 .idea/

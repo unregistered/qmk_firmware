@@ -21,4 +21,6 @@
 #undef DEBOUNCE
 #define DEBOUNCE 7
 
+#define DYNAMIC_KEYMAP_LAYER_COUNT 8
+
 #define TAPPING_TERM 130
