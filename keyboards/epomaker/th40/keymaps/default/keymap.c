@@ -42,6 +42,7 @@
 #define X_HYPRC HYPR(KC_C)
 #define KC_CLFT LCTL(KC_LEFT)
 #define KC_CRGT LCTL(KC_RGHT)
+#define KC_SCRN SGUI(KC_4)
 
 const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
     [0] = LAYOUT_tkl_ansi( // BASE
@@ -71,7 +72,7 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
     [4] = LAYOUT_tkl_ansi( // MEDIA PLANE
         XXXXXXX,KC_1   ,KC_2   ,KC_3   ,KC_4   ,KC_5   ,KC_6   ,KC_7   ,KC_8   ,KC_9   ,KC_0   ,KC_MUTE,
         KC_SLEP,XXXXXXX,KC_CLFT,XXXXXXX,KC_CRGT,XXXXXXX,XXXXXXX,XXXXXXX,XXXXXXX,XXXXXXX,        KC_VOLU,
-        _______,XXXXXXX,XXXXXXX,XXXXXXX,XXXXXXX,XXXXXXX,XXXXXXX,XXXXXXX,XXXXXXX,XXXXXXX,XXXXXXX,KC_VOLD,
+        _______,KC_SCRN,XXXXXXX,XXXXXXX,XXXXXXX,XXXXXXX,XXXXXXX,XXXXXXX,XXXXXXX,XXXXXXX,XXXXXXX,KC_VOLD,
         XXXXXXX,_______,_______,                _______,XXXXXXX,_______,        _______,XXXXXXX,KC_NO
     )
 };
