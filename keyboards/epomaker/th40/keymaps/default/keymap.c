@@ -30,8 +30,8 @@
 #define KC_RPAR LSFT(KC_0)
 #define KC_USCR LSFT(KC_MINS)
 
-#define LV_SYMB LT(L_SYMB, KC_BSPC)
-#define LV_NUMP LT(L_NUMP, KC_ENT)
+#define LV_SYMB MO(L_SYMB)
+#define LV_NUMP MO(L_NUMP)
 #define LV_CTRL LT(L_CTRL, KC_MINS)
 #define LV_MEDA MO(L_MEDA)
 #define XX_HYPR MT(MOD_LCTL | MOD_LSFT | MOD_LALT | MOD_LGUI, KC_SLSH)
@@ -42,7 +42,7 @@
 #define X_HYPRC HYPR(KC_C)
 #define KC_CLFT LCTL(KC_LEFT)
 #define KC_CRGT LCTL(KC_RGHT)
-#define KC_SCRN SGUI(KC_4)
+#define KC_SCRN LSFT(LGUI(KC_4))
 
 const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
     [0] = LAYOUT_tkl_ansi( // BASE
